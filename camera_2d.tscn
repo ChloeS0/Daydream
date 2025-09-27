@@ -1,0 +1,14 @@
+[gd_scene load_steps=2 format=3 uid="uid://ce35gnxne7asx"]
+
+[ext_resource type="Texture2D" uid="uid://tsmtm7daqckx" path="res://human-male-base_0.png" id="1_u0e42"]
+
+[node name="Camera2D" type="Camera2D"]
+position = Vector2(145, 128)
+
+[node name="Node" type="Node" parent="."]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="Node"]
+position = Vector2(-2, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="Node/CharacterBody2D"]
+texture = ExtResource("1_u0e42")
